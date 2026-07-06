@@ -1,0 +1,17 @@
+Dataset,Modo,OES_e_o_melhor_em,OES_rank_mediano,melhor_sMAPE
+finnish,baseline,0/1 métrica(s),4,OES-pond
+finnish,melhorado,0/1 métrica(s),2,SVM
+maxwell,baseline,0/1 métrica(s),5,Static
+maxwell,melhorado,0/1 métrica(s),4,SVM
+desharnais,baseline,0/1 métrica(s),2,DES
+desharnais,melhorado,0/1 métrica(s),2,DES
+china,baseline,0/1 métrica(s),6,MLP
+china,melhorado,0/1 métrica(s),2,SVM
+kitchenham,baseline,1/1 métrica(s),1,Proposed
+kitchenham,melhorado,0/1 métrica(s),2,DES
+coc81,baseline,0/1 métrica(s),4,NB
+coc81,melhorado,0/1 métrica(s),5,Static
+debutanizer,baseline,0/1 métrica(s),4,kNN
+debutanizer,melhorado,0/1 métrica(s),3,DES
+abalone,baseline,0/1 métrica(s),2,OES-pond
+abalone,melhorado,0/1 métrica(s),3,OES-pond

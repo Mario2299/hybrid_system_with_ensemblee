@@ -1,0 +1,5 @@
+Model,Finnish_v2,Finnish_v1,Maxwell_v2,Maxwell_v1
+Static Ensemble Selection (SES),0.0187,0.766,0.7381,0.2935
+Dynamic Ensemble Selection (DES),0.0656,0.9542,0.953,0.4413
+Omni Ensemble Selection (OES),0.0275,0.8651,0.768,0.3736
+OES ponderado por competencia (DW),0.025,0.8832,0.768,0.3525

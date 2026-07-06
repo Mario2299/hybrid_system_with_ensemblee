@@ -1,0 +1,9 @@
+Dataset,Ensemble,sMAPE_mean,sMAPE_std
+Finnish,SES,56.488,3.2728
+Finnish,DES,56.7029,3.8464
+Finnish,OES,55.818,3.0747
+Finnish,OES-pond,56.2299,3.1949
+Maxwell,SES,52.0482,5.274
+Maxwell,DES,53.3166,6.715
+Maxwell,OES,49.6063,5.6894
+Maxwell,OES-pond,50.879,5.602
